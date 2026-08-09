@@ -1,14 +1,16 @@
 # `warlpiri_synth` Module Map
 
-Implementation begins after the bootstrap schema is reviewed.
+The deterministic W-only baseline, offline W+G preflight components, a
+one-input W+G provider smoke and a full saved W+G run are implemented. The
+evaluator builds provider-free structural comparison material from the two
+saved runs.
 
-- `schemas.py`: record-level validation and typed structures.
-- `io.py`: JSONL, hashes and run-directory support.
-- `baseline.py`: deterministic W-only mapping.
+- `io.py`: JSONL loading/writing and hashes.
+- `baseline.py`: deterministic longest-gloss mapping with source-token trace.
 - `retrieval.py`: deterministic lexical and grammar-card selection.
 - `prompting.py`: versioned JSON-only request rendering.
-- `providers.py`: DeepSeek-compatible transport and failure records.
-- `pipeline.py`: W+G batch orchestration.
+- `providers.py`: DeepSeek-compatible transport and safe failures.
+- `pipeline.py`: provider outcome to preserved W+G output record.
 - `validation.py`: output and trace checks.
 - `evaluation.py`: summary and case-table generation.
 

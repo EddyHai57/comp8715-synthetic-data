@@ -1,0 +1,12 @@
+run_id: "wg-v2-team-20260810-001"
+input_version: "v2-team"
+model: "deepseek-v4-flash"
+base_url: "https://api.deepseek.com"
+temperature: 0.0
+timeout_seconds: 60
+max_candidates_per_gloss: 2
+input_path: "inputs/v2_team_lexicon/controlled_english_v2_team.jsonl"
+lexicon_path: "resources/v2_team_lexicon/lexicon_v2_team.jsonl"
+grammar_cards_path: "resources/grammar_cards_v1.jsonl"
+dry_run_output_dir: "results/wg-v2-team-20260810-001-dry-run"
+output_dir: "results/wg-v2-team-20260810-001"

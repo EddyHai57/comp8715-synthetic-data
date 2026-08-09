@@ -1,0 +1,47 @@
+{
+  "baseline_run_id": "w-only-v2-team-20260810-001",
+  "case_material": {
+    "w_only_unmapped_limitation": {
+      "requested": 2,
+      "selected": 2,
+      "sufficient": true
+    },
+    "wg_structured_trace": {
+      "requested": 3,
+      "selected": 3,
+      "sufficient": true
+    }
+  },
+  "comparison_config_hash": "68cd912f3765d21edb90aa82585be4e2930223a11b907039e74af762127798d6",
+  "comparison_contract_version": "comparison-v1",
+  "comparison_id": "comparison-w-only-vs-wg-v2-team-20260810-001",
+  "input_alignment": {
+    "baseline_count": 16,
+    "baseline_only_ids": [],
+    "common_count": 16,
+    "exact_match": true,
+    "wg_count": 16,
+    "wg_only_ids": []
+  },
+  "input_version": "v2-team",
+  "source_hashes": {
+    "grammar_cards_hash": "ac3c9ff3d564a0ad8ddcd02e39b43ec2bd4e0b31ced2d5c5b60a8541fdf2769f",
+    "input_hash": "5e3db20a067065656f70b91c41427636620a0d3792f424dcdd945fd9b88ccad4",
+    "lexicon_hash": "5d65f6305688335c6284524bef1643cfc62970d872b23ee139b6b4fc6f5cd654"
+  },
+  "w_only_trace": {
+    "records_with_unmapped_source_tokens": 16,
+    "unmapped_source_token_count": 53
+  },
+  "wg_run_id": "wg-v2-team-20260810-001",
+  "wg_structure": {
+    "parse_status_counts": {
+      "ok": 14,
+      "provider_error": 2
+    },
+    "provider_error_records": 2,
+    "records_with_nonempty_output": 14,
+    "records_with_selected_cards": 16,
+    "records_with_traceable_used_ids": 14
+  }
+}

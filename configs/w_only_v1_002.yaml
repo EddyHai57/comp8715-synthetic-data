@@ -1,0 +1,6 @@
+run_id: "w-only-v1-20260809-002"
+input_version: "v1"
+input_path: "inputs/controlled_english_v1.jsonl"
+lexicon_path: "resources/lexicon_v1.jsonl"
+grammar_cards_path: "resources/grammar_cards_v1.jsonl"
+output_dir: "results/w-only-v1-20260809-002"

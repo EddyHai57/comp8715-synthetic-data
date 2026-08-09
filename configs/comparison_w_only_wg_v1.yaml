@@ -1,0 +1,4 @@
+comparison_id: "comparison-w-only-vs-wg-v1-20260809-001"
+baseline_run_dir: "results/w-only-v1-20260809-002"
+wg_run_dir: "results/wg-v1-20260809-001"
+output_dir: "results/comparison-w-only-vs-wg-v1-20260809-001"

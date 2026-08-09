@@ -1,0 +1,102 @@
+{
+  "case_material": {
+    "three_method_trace": {
+      "available": 14,
+      "selected": 2
+    },
+    "wg_provider_error": {
+      "available": 2,
+      "selected": 2
+    }
+  },
+  "comparison_config_hash": "d715015866b7f301dd6cf0eed4cde8764fc987074126a81d5b530b4d1494a86f",
+  "comparison_contract_version": "three-method-comparison-v1",
+  "comparison_id": "three-method-comparison-v2-team-20260810-001",
+  "input_alignment": {
+    "all_exact_match": true,
+    "expected_count": 16,
+    "lexc_word_count": 16,
+    "lexc_word_only_ids": [],
+    "w_only_count": 16,
+    "w_only_only_ids": [],
+    "wg_count": 16,
+    "wg_only_ids": []
+  },
+  "methods": {
+    "lexc_word": {
+      "actual_grammar_card_use": false,
+      "mechanism": "LexC TSV loader seeded token-level dictionary substitution",
+      "provider": "none",
+      "record_count": 16,
+      "records_with_nonempty_output": 16,
+      "records_with_unmapped_source_tokens": 16,
+      "records_with_used_entry_ids": 16,
+      "role": "secondary_dictionary_style_baseline",
+      "run_id": "lexc-word-v2-team-20260810-001",
+      "translate_seed": 0,
+      "translated_token_count": 22,
+      "unknown_fallback": "passthrough",
+      "unmapped_source_token_count": 55
+    },
+    "w_only": {
+      "actual_grammar_card_use": false,
+      "mechanism": "project deterministic lexical substitution",
+      "provider": "none",
+      "record_count": 16,
+      "records_with_nonempty_output": 16,
+      "records_with_unmapped_source_tokens": 16,
+      "records_with_used_entry_ids": 16,
+      "role": "primary_ablation_baseline",
+      "run_id": "w-only-v2-team-20260810-001",
+      "unmapped_source_token_count": 53
+    },
+    "wg": {
+      "actual_grammar_card_use": true,
+      "mechanism": "lexical retrieval plus selected grammar cards then provider generation",
+      "model": "deepseek-v4-flash",
+      "parse_status_counts": {
+        "ok": 14,
+        "provider_error": 2
+      },
+      "provider": "deepseek",
+      "provider_error_records": 2,
+      "record_count": 16,
+      "records_with_candidate_entry_ids": 16,
+      "records_with_nonempty_output": 14,
+      "records_with_selected_card_ids": 16,
+      "records_with_traceable_used_entry_ids": 14,
+      "role": "primary_ablation_treatment",
+      "run_id": "wg-v2-team-20260810-001",
+      "temperature": 0.0
+    }
+  },
+  "resource_alignment": {
+    "grammar_cards_hash": "ac3c9ff3d564a0ad8ddcd02e39b43ec2bd4e0b31ced2d5c5b60a8541fdf2769f",
+    "input_hash": "5e3db20a067065656f70b91c41427636620a0d3792f424dcdd945fd9b88ccad4",
+    "input_version": "v2-team",
+    "lexc_source_snapshot_hash": "6f0e07c147960e10ff31d5e2d884bd3f4e6f528836871fb90ae509d94c069482",
+    "lexicon_hash": "5d65f6305688335c6284524bef1643cfc62970d872b23ee139b6b4fc6f5cd654"
+  },
+  "run_ids": {
+    "lexc_word": "lexc-word-v2-team-20260810-001",
+    "w_only": "w-only-v2-team-20260810-001",
+    "wg": "wg-v2-team-20260810-001"
+  },
+  "wg_validator_summary": {
+    "distinct_input_ids": 16,
+    "duplicate_input_ids": [],
+    "forbidden_field_hits": [],
+    "missing_input_ids": [],
+    "parse_status_counts": {
+      "ok": 14,
+      "provider_error": 2
+    },
+    "provider_error_preservation_violations": [],
+    "record_count": 16,
+    "unexpected_input_ids": [],
+    "unknown_candidate_entry_ids": [],
+    "unknown_selected_card_ids": [],
+    "used_entry_ids_outside_candidates": [],
+    "valid": true
+  }
+}

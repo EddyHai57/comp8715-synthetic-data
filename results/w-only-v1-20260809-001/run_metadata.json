@@ -1,0 +1,17 @@
+{
+  "completed_at": "2026-08-09T14:04:18.509206+00:00",
+  "config_hash": "24714515fc7fb7886fc01ed30bd8e2d63e12f92f4e1c1716f8a02a4350d741c8",
+  "git_branch": "chore/bootstrap",
+  "git_commit": "8e6c5501638140711a6a4f709256c95c33a90c1b",
+  "grammar_cards_hash": "ac3c9ff3d564a0ad8ddcd02e39b43ec2bd4e0b31ced2d5c5b60a8541fdf2769f",
+  "input_hash": "19810328b250ef4e1815b780c52f3e261aef1ca2b917d6d3cfca7e072ea03766",
+  "input_version": "v1",
+  "lexicon_hash": "6e7ca417e611edbb4be1dc4f1e90864a84bec77c6412500f2b35d050ab00b562",
+  "model": "none",
+  "pipeline": "w-only",
+  "provider": "none",
+  "record_count": 16,
+  "run_id": "w-only-v1-20260809-001",
+  "started_at": "2026-08-09T14:04:18.507697+00:00",
+  "temperature": null
+}

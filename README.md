@@ -33,7 +33,10 @@ The current work is a synthetic-data prototype, not a complete end-to-end machin
 
 ## Working status
 
-Bootstrap is in progress on `chore/bootstrap`. No experiment result, API output, or model-quality claim has been published from this repository yet. See [STATE.md](STATE.md) for the next concrete step.
+The deterministic W-only baseline and W+G pipeline each have saved,
+auditable `v1` runs on `chore/bootstrap`. Their provider-free structural
+comparison materials are saved; the project stops here pending a report-phase
+decision. See [STATE.md](STATE.md) for the evidence boundary.
 
 ## Local configuration
 

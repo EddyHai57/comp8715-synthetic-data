@@ -1,0 +1,6 @@
+run_id: "w-only-v2-team-20260810-001"
+input_version: "v2-team"
+input_path: "inputs/v2_team_lexicon/controlled_english_v2_team.jsonl"
+lexicon_path: "resources/v2_team_lexicon/lexicon_v2_team.jsonl"
+grammar_cards_path: "resources/grammar_cards_v1.jsonl"
+output_dir: "results/w-only-v2-team-20260810-001"

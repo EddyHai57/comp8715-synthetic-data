@@ -1,0 +1,12 @@
+run_id: "wg-v1-20260809-001"
+input_version: "v1"
+model: "deepseek-v4-flash"
+base_url: "https://api.deepseek.com"
+temperature: 0.0
+timeout_seconds: 60
+max_candidates_per_gloss: 2
+input_path: "inputs/controlled_english_v1.jsonl"
+lexicon_path: "resources/lexicon_v1.jsonl"
+grammar_cards_path: "resources/grammar_cards_v1.jsonl"
+dry_run_output_dir: "results/wg-dry-run-v1-20260809-001"
+output_dir: "results/wg-v1-20260809-001"

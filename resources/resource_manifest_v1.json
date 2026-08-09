@@ -1,0 +1,15 @@
+{
+  "grammar_cards": {
+    "path": "grammar_cards_v1.jsonl",
+    "record_count": 10,
+    "sha256": "ac3c9ff3d564a0ad8ddcd02e39b43ec2bd4e0b31ced2d5c5b60a8541fdf2769f",
+    "source_resource_id": "legacy-warlpiri-grammar-cards-v1"
+  },
+  "lexicon": {
+    "path": "lexicon_v1.jsonl",
+    "record_count": 46,
+    "sha256": "6e7ca417e611edbb4be1dc4f1e90864a84bec77c6412500f2b35d050ab00b562",
+    "source_resource_id": "legacy-warlpiri-lexicon-v1"
+  },
+  "resource_version": "v1"
+}

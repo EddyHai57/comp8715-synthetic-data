@@ -1,0 +1,13 @@
+{
+  "binding_method": "exact non-function-word team TSV gloss phrase match; source required glosses preferred",
+  "grammar_cards_hash": "ac3c9ff3d564a0ad8ddcd02e39b43ec2bd4e0b31ced2d5c5b60a8541fdf2769f",
+  "grammar_cards_path": "grammar_cards_v1.jsonl",
+  "input_hash": "5e3db20a067065656f70b91c41427636620a0d3792f424dcdd945fd9b88ccad4",
+  "input_version": "v2-team",
+  "lexicon_hash": "5d65f6305688335c6284524bef1643cfc62970d872b23ee139b6b4fc6f5cd654",
+  "lexicon_path": "lexicon_v2_team.jsonl",
+  "path": "controlled_english_v2_team.jsonl",
+  "record_count": 16,
+  "source_input_hash": "19810328b250ef4e1815b780c52f3e261aef1ca2b917d6d3cfca7e072ea03766",
+  "source_input_path": "controlled_english_v1.jsonl"
+}

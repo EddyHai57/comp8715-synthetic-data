@@ -1,0 +1,8 @@
+{
+  "input_version": "v1",
+  "path": "controlled_english_v1.jsonl",
+  "record_count": 16,
+  "sha256": "19810328b250ef4e1815b780c52f3e261aef1ca2b917d6d3cfca7e072ea03766",
+  "lexicon_sha256": "6e7ca417e611edbb4be1dc4f1e90864a84bec77c6412500f2b35d050ab00b562",
+  "grammar_cards_sha256": "ac3c9ff3d564a0ad8ddcd02e39b43ec2bd4e0b31ced2d5c5b60a8541fdf2769f"
+}

@@ -1,0 +1,17 @@
+{
+  "lexicon": {
+    "path": "lexicon_v2_team.jsonl",
+    "record_count": 1557,
+    "sha256": "5d65f6305688335c6284524bef1643cfc62970d872b23ee139b6b4fc6f5cd654",
+    "source_resource_id": "team-provided-warlpiri-lexc-tsv-v2"
+  },
+  "license_status": "unconfirmed",
+  "resource_classification": "team-provided working lexicon",
+  "resource_version": "v2",
+  "source_snapshot": {
+    "path": "lexc_en_wbp_v2.tsv",
+    "record_count": 1557,
+    "sha256": "6f0e07c147960e10ff31d5e2d884bd3f4e6f528836871fb90ae509d94c069482",
+    "source_relative_path": "references/lexc-draft-plan/LexC-Gen/lexicons/en_wbp.tsv"
+  }
+}
